@@ -1,0 +1,19 @@
+[mc.shared.search]
+0=ssh_pwaut
+
+[cmdline]
+0=
+
+[Dir Hist New Right Panel]
+0=/
+1=/var/lib
+2=/var
+3=/var/log
+4=/root
+
+[Dir Hist New Left Panel]
+0=/etc/ssh
+1=/etc/cloud
+2=/etc
+3=/
+4=/root
